@@ -1,53 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Kaio Macedo — Software Engineer · .NET &amp; AI Agents">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Spec first. Tests always. A spec goes into an agent that calls MCP tools and RAG, its output passes the tests, and it ships.">
   <defs>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#1F2329" stroke-width="1"/>
     </pattern>
-    <radialGradient id="glow" cx="78%" cy="50%" r="45%">
-      <stop offset="0" stop-color="#FF7A1A" stop-opacity=".22"/>
+    <radialGradient id="glow" cx="69%" cy="50%" r="45%">
+      <stop offset="0" stop-color="#FF7A1A" stop-opacity=".2"/>
       <stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/>
     </radialGradient>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto">
-      <path d="M0 0L10 5L0 10Z" fill="#4A5059"/>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#5A606A"/>
     </marker>
     <marker id="arrow-hot" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto">
       <path d="M0 0L10 5L0 10Z" fill="#FF7A1A"/>
+    </marker>
+    <marker id="arrow-ok" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#7CE65A"/>
     </marker>
   </defs>
   <rect width="1280" height="320" rx="16" fill="#0F1114"/>
   <rect width="1280" height="320" rx="16" fill="url(#grid)"/>
   <rect width="1280" height="320" rx="16" fill="url(#glow)"/>
-  <rect x="64" y="72" width="6" height="176" rx="3" fill="#FF7A1A"/>
 
-  <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
-    <text x="96" y="132" font-size="60" font-weight="700" fill="#F5F5F5">Kaio Macedo</text>
-    <text x="98" y="182" font-size="28" fill="#FF7A1A" font-weight="600">Software Engineer · .NET &amp; AI Agents</text>
-    <text x="98" y="226" font-size="18" fill="#AFB2B6" font-family="Cascadia Code, Consolas, Menlo, monospace">C# · .NET 10 · RAG · MCP · A2A · Voice AI · spec-driven</text>
+  <rect x="64" y="98" width="6" height="124" rx="3" fill="#FF7A1A"/>
+  <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="700">
+    <text x="96" y="150" fill="#F5F5F5">Spec first.</text>
+    <text x="96" y="214" fill="#FF7A1A">Tests always.</text>
   </g>
 
-  <!-- agent flow: ask → agent → tools (mcp) or knowledge (rag) → answer; the orange path is the one taken -->
-  <g id="flow">
-    <g fill="none" stroke-width="2">
-      <path d="M948 160L998 216" stroke="#3A3F47" marker-end="url(#arrow)"/>
-      <path d="M1060 216L1108 160" stroke="#3A3F47" marker-end="url(#arrow)"/>
-      <g stroke="#FF7A1A" stroke-dasharray="6 6" marker-end="url(#arrow-hot)">
-        <path d="M820 160H858"/>
-        <path d="M948 160L998 104"/>
-        <path d="M1060 104L1108 160"/>
-      </g>
+  <!-- the work: spec → agent (calls mcp / rag and back) → tests → ship. Orange until the tests pass, green after. -->
+  <g id="flow" transform="translate(-30 0)">
+    <!-- spec.md -->
+    <path d="M644 122H680L696 138V194Q696 198 692 198H644Q640 198 640 194V126Q640 122 644 122Z" fill="#1A1D22" stroke="#AFB2B6" stroke-width="2"/>
+    <path d="M680 122V138H696" fill="none" stroke="#AFB2B6" stroke-width="2"/>
+    <path d="M650 150H672" stroke="#FF7A1A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M650 162H686M650 172H680M650 182H684" stroke="#4A5059" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- agent and its calls -->
+    <g fill="none" stroke="#5A606A" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M816 126V82"/>
+      <path d="M832 80V124"/>
+      <path d="M816 194V238"/>
+      <path d="M832 240V196"/>
     </g>
-    <g font-family="Cascadia Code, Consolas, Menlo, monospace" text-anchor="middle">
-      <rect x="756" y="140" width="64" height="40" rx="20" fill="#1A1D22" stroke="#AFB2B6" stroke-width="2"/>
-      <text x="788" y="165" font-size="14" fill="#AFB2B6">ask</text>
-      <rect x="860" y="128" width="88" height="64" rx="12" fill="#1A1D22" stroke="#FF7A1A" stroke-width="3"/>
-      <text x="904" y="166" font-size="16" fill="#F5F5F5">agent</text>
-      <rect x="1000" y="80" width="60" height="48" rx="10" fill="#1A1D22" stroke="#AFB2B6" stroke-width="2"/>
-      <text x="1030" y="109" font-size="14" fill="#AFB2B6">mcp</text>
-      <rect x="1000" y="192" width="60" height="48" rx="10" fill="#1A1D22" stroke="#AFB2B6" stroke-width="2"/>
-      <text x="1030" y="221" font-size="14" fill="#AFB2B6">rag</text>
-      <rect x="1110" y="136" width="104" height="48" rx="24" fill="#1A1D22" stroke="#7CE65A" stroke-width="3"/>
-      <path d="M1126 160l5 5 10-11" fill="none" stroke="#7CE65A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="1175" y="165" font-size="15" fill="#F5F5F5">answer</text>
+    <rect x="794" y="48" width="60" height="30" rx="15" fill="#1A1D22" stroke="#AFB2B6" stroke-width="2"/>
+    <rect x="794" y="242" width="60" height="30" rx="15" fill="#1A1D22" stroke="#AFB2B6" stroke-width="2"/>
+    <rect x="768" y="128" width="112" height="64" rx="12" fill="#1A1D22" stroke="#FF7A1A" stroke-width="2.5"/>
+
+    <g fill="none" stroke-width="2">
+      <path d="M700 160H764" stroke="#FF7A1A" stroke-dasharray="6 6" marker-end="url(#arrow-hot)"/>
+      <path d="M882 160H936" stroke="#FF7A1A" stroke-dasharray="6 6" marker-end="url(#arrow-hot)"/>
+      <path d="M1082 160H1132" stroke="#7CE65A" marker-end="url(#arrow-ok)"/>
+    </g>
+    <circle cx="908" cy="160" r="12" fill="#FF7A1A" opacity=".22"/>
+    <circle cx="908" cy="160" r="5.5" fill="#FF7A1A"/>
+
+    <!-- tests: all green -->
+    <rect x="940" y="112" width="140" height="96" rx="10" fill="#1A1D22" stroke="#7CE65A" stroke-width="2"/>
+    <g fill="none" stroke="#7CE65A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M954 136l4 4 8-9M954 160l4 4 8-9M954 184l4 4 8-9"/>
+    </g>
+    <path d="M978 136H1062M978 160H1050M978 184H1066" stroke="#2E333A" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- ship -->
+    <circle cx="1158" cy="160" r="24" fill="#7CE65A"/>
+    <path d="M1158 172V149M1148 158L1158 148L1168 158" fill="none" stroke="#0F1114" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g font-family="Cascadia Code, Consolas, Menlo, monospace" text-anchor="middle" font-size="13">
+      <text x="824" y="166" font-size="16" fill="#F5F5F5">agent</text>
+      <text x="824" y="67" fill="#AFB2B6">mcp</text>
+      <text x="824" y="261" fill="#AFB2B6">rag</text>
+      <text x="668" y="232" fill="#AFB2B6">spec.md</text>
+      <text x="1010" y="232" fill="#7CE65A">tests</text>
+      <text x="1158" y="232" fill="#7CE65A">ship</text>
     </g>
   </g>
 </svg>

@@ -1,12 +1,8 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Kaio Macedo — Software Engineer · .NET & AI Agents" width="100%" />
+  <img src="assets/banner.png" alt="Spec first. Tests always. A spec goes into an agent that calls MCP tools and RAG; its output passes the tests and ships." width="100%" />
 </p>
 
 <div align="center">
-
-### Software Engineer · .NET & AI Agents
-
-*AI agents that ship with a spec, tests and a deploy pipeline. Process thinking first, automation second.*
 
 **Backend**
 
@@ -41,10 +37,6 @@
 ## 01 / About
 
 I'm a **software engineer from Niterói, Brazil**, building **AI agents on .NET**: services that read real documents, retrieve from official sources, talk to other agents, and come with the tests and the pipeline to prove they work.
-
-**Backend:** C#, .NET 10 and ASP.NET Core, PostgreSQL, Docker, layered services guarded by architecture tests, OpenTelemetry, and CI/CD.
-
-**AI engineering:** RAG with PgVector, MCP servers and clients, agent-to-agent (A2A) integration, Semantic Kernel and the OpenAI SDK, Gemini Live for voice, and LangGraph.
 
 **Process:** I started in business process improvement, mapping sales processes with BPM/BPMN and automating them with the Microsoft Power Platform (one sales form went from 105 fields to 33). I still build agents the same way: understand the process first, then automate the part that hurts.
 
@@ -106,7 +98,7 @@ Agent-to-agent protocols · Local voice models · Agent harnesses · RAG retriev
 
 <div align="center">
 
-**Spec first. Tests always. Agents that do one job well.**
+**Agents that do one job well.**
 
 [Connect on LinkedIn](https://www.linkedin.com/in/kaio-macedo-9692b6151/)
 
