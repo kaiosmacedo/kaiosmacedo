@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Kaio Macedo — Software Engineer · .NET & AI Agents" width="100%" />
+  <img src="assets/banner.png" alt="Kaio Macedo — Software Engineer · .NET & AI Agents" width="100%" />
 </p>
 
 <div align="center">
