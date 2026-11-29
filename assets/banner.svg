@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Kaio Macedo — Software Engineer · .NET &amp; AI Agents">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1F2329" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="78%" cy="50%" r="45%">
+      <stop offset="0" stop-color="#FF7A1A" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" rx="16" fill="#0F1114"/>
+  <rect width="1280" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1280" height="320" rx="16" fill="url(#glow)"/>
+  <rect x="64" y="72" width="6" height="176" rx="3" fill="#FF7A1A"/>
+
+  <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+    <text x="96" y="132" font-size="60" font-weight="700" fill="#F5F5F5">Kaio Macedo</text>
+    <text x="98" y="182" font-size="28" fill="#FF7A1A" font-weight="600">Software Engineer · .NET &amp; AI Agents</text>
+    <text x="98" y="226" font-size="18" fill="#AFB2B6" font-family="Cascadia Code, Consolas, Menlo, monospace">C# · .NET 10 · RAG · MCP · A2A · Voice AI · spec-driven</text>
+  </g>
+
+  <!-- agent flow: request → agent → tools / knowledge → answer -->
+  <g fill="none" stroke="#3A3F47" stroke-width="2">
+    <path d="M846 160H930"/>
+    <path d="M1010 160L1074 104"/>
+    <path d="M1010 160L1074 216"/>
+    <path d="M1130 104L1186 160"/>
+    <path d="M1130 216L1186 160"/>
+  </g>
+  <g fill="none" stroke="#FF7A1A" stroke-width="2" stroke-dasharray="6 6">
+    <path d="M846 160H930"/>
+    <path d="M1130 104L1186 160"/>
+  </g>
+  <circle cx="830" cy="160" r="16" fill="#0F1114" stroke="#7CE65A" stroke-width="3"/>
+  <rect x="930" y="128" width="80" height="64" rx="12" fill="#1A1D22" stroke="#FF7A1A" stroke-width="3"/>
+  <text x="970" y="167" text-anchor="middle" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="16" fill="#F5F5F5">agent</text>
+  <rect x="1074" y="78" width="56" height="52" rx="10" fill="#1A1D22" stroke="#AFB2B6" stroke-width="2"/>
+  <text x="1102" y="110" text-anchor="middle" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="14" fill="#AFB2B6">mcp</text>
+  <rect x="1074" y="190" width="56" height="52" rx="10" fill="#1A1D22" stroke="#AFB2B6" stroke-width="2"/>
+  <text x="1102" y="222" text-anchor="middle" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="14" fill="#AFB2B6">rag</text>
+  <path d="M1186 160L1206 140L1226 160L1206 180Z" fill="#1A1D22" stroke="#FF7A1A" stroke-width="3"/>
+</svg>
