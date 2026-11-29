@@ -32,7 +32,7 @@
 ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-0F1114?style=flat-square&logo=opentelemetry&logoColor=FF7A1A)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-0F1114?style=flat-square&logo=claude&logoColor=FF7A1A)
 
-[Selected work](#02--selected-work) · [Engineering focus](#04--engineering-focus) · [Currently exploring](#05--currently-exploring)
+[LinkedIn](https://www.linkedin.com/in/kaio-macedo-9692b6151/) · [Selected work](#02--selected-work) · [Engineering focus](#04--engineering-focus) · [Currently exploring](#05--currently-exploring)
 
 </div>
 
@@ -130,5 +130,7 @@ Agent-to-agent protocols · Local voice models · Agent harnesses · RAG retriev
 <div align="center">
 
 **Spec first. Tests always. Agents that do one job well.**
+
+[Connect on LinkedIn](https://www.linkedin.com/in/kaio-macedo-9692b6151/)
 
 </div>
