@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="An ECF file goes into the agent by REST or A2A. The agent runs its steps and searches the official manuals over MCP, in a RAG base on PgVector. It answers HTTP 201 with the verdict recusado, the finding EST-CAMPO-006 on line 1 and the manual page, 63.">
+  <!-- Agente-ECF at a glance, same look as banner.svg. The card shows the real answer of the live demo
+       (POST /analises with tests/Api.Agente.Tests/Dados/ecf/gabarito/01-valor-fora-da-lista.txt). -->
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1F2329" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="68%" cy="45%" r="50%">
+      <stop offset="0" stop-color="#FF7A1A" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#5A606A"/>
+    </marker>
+    <marker id="arrow-hot" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#FF7A1A"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="400" rx="16" fill="#0F1114"/>
+  <rect width="1280" height="400" rx="16" fill="url(#grid)"/>
+  <rect width="1280" height="400" rx="16" fill="url(#glow)"/>
+
+  <g transform="translate(70 -36)">
+    <!-- ecf.txt -->
+    <g transform="translate(-560 32)">
+      <path d="M644 122H680L696 138V194Q696 198 692 198H644Q640 198 640 194V126Q640 122 644 122Z" fill="#1A1D22" stroke="#AFB2B6" stroke-width="2"/>
+      <path d="M680 122V138H696" fill="none" stroke="#AFB2B6" stroke-width="2"/>
+      <path d="M650 150H672" stroke="#FF7A1A" stroke-width="3" stroke-linecap="round"/>
+      <path d="M650 162H686M650 172H680M650 182H684" stroke="#4A5059" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <path d="M152 192H256" fill="none" stroke="#FF7A1A" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#arrow-hot)"/>
+
+    <!-- agent: 9 steps; the hollow ones are not built yet, and the answer says so -->
+    <rect x="262" y="120" width="300" height="144" rx="12" fill="#1A1D22" stroke="#FF7A1A" stroke-width="2.5"/>
+    <g fill="#FF7A1A">
+      <circle cx="308" cy="212" r="6"/><circle cx="334" cy="212" r="6"/><circle cx="360" cy="212" r="6"/>
+      <circle cx="386" cy="212" r="6"/><circle cx="412" cy="212" r="6"/><circle cx="516" cy="212" r="6"/>
+    </g>
+    <g fill="none" stroke="#5A606A" stroke-width="2">
+      <circle cx="438" cy="212" r="5"/><circle cx="464" cy="212" r="5"/><circle cx="490" cy="212" r="5"/>
+    </g>
+
+    <!-- mcp, down and back -->
+    <g fill="none" stroke="#5A606A" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M400 266V314"/>
+      <path d="M424 316V268"/>
+    </g>
+    <rect x="322" y="318" width="180" height="52" rx="12" fill="#1A1D22" stroke="#AFB2B6" stroke-width="2"/>
+    <g fill="none" stroke="#AFB2B6" stroke-width="2">
+      <ellipse cx="346" cy="333" rx="11" ry="4"/>
+      <path d="M335 333V352C335 354.5 340 356.5 346 356.5S357 354.5 357 352V333"/>
+    </g>
+
+    <path d="M574 192H670" fill="none" stroke="#FF7A1A" stroke-width="2" marker-end="url(#arrow-hot)"/>
+
+    <!-- the answer -->
+    <rect x="676" y="112" width="384" height="176" rx="10" fill="#1A1D22" stroke="#AFB2B6" stroke-width="2"/>
+    <path d="M676 156H1060" stroke="#2E333A" stroke-width="2"/>
+    <rect x="1006" y="125" width="40" height="20" rx="10" fill="#7CE65A" fill-opacity=".14" stroke="#7CE65A" stroke-width="1.5"/>
+
+    <g font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="13" fill="#AFB2B6">
+      <text x="108" y="258" text-anchor="middle">ecf.txt</text>
+      <text x="204" y="180" text-anchor="middle">rest</text>
+      <text x="204" y="214" text-anchor="middle">a2a</text>
+      <text x="412" y="166" text-anchor="middle" font-size="16" fill="#F5F5F5">agent</text>
+      <text x="412" y="246" text-anchor="middle" font-size="12" fill="#5A606A">9 steps</text>
+      <text x="436" y="296">mcp</text>
+      <text x="368" y="340" font-size="14" fill="#F5F5F5">rag · pgvector</text>
+      <text x="368" y="359" font-size="12">manuals 7–12</text>
+      <text x="698" y="140">POST /analises</text>
+      <text x="1026" y="139" text-anchor="middle" font-size="12" fill="#7CE65A">201</text>
+      <g font-size="15">
+        <text x="698" y="190">"veredito": <tspan fill="#FF7A1A">"recusado"</tspan>,</text>
+        <text x="698" y="216">"fundamento": <tspan fill="#F5F5F5">"EST-CAMPO-006"</tspan>,</text>
+        <text x="698" y="242">"linha": <tspan fill="#F5F5F5">1</tspan>,</text>
+        <text x="698" y="268">"fonte": <tspan fill="#7CE65A">"manual L12, p. 63"</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>
