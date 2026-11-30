@@ -64,6 +64,20 @@ A browser-only BPMN modeler and viewer with token simulation, batch simulation w
 
 [Live demo](https://niu-tech.github.io/bpmn/) · [Repository](https://github.com/niu-tech/bpmn)
 
+### AI agents · Tax filings
+
+#### 02 — [ECF tax-filing agent](https://github.com/kaiosmacedo/Agente-ECF)
+
+**AI Agents · RAG · MCP · A2A** — built spec-first
+
+A .NET 10 agent that checks Brazilian ECF/SPED corporate tax filings: it identifies the layout version, validates every record against the official manual and returns a verdict with what to fix, each rule citing the manual page. It answers questions only with passages from the manuals (RAG over PgVector, searched over MCP), and other agents can call it over A2A.
+
+`C#` · `.NET 10` · `ASP.NET Core` · `PostgreSQL` · `PgVector` · `MCP` · `A2A` · `OpenTelemetry` · `GitHub Actions`
+
+**Engineering evidence:** 430+ xUnit tests (in-memory HTTP, PostgreSQL in containers, contract and architecture tests); every change goes through OpenSpec (proposal → spec → plan → tasks), validated in strict mode, with ADRs; no rule is made up, each one cites the manual, the version and the page.
+
+[Repository](https://github.com/kaiosmacedo/Agente-ECF)
+
 ### Developer tooling — Claude Code skills (pt-BR)
 
 - **[painel-obsidian](https://github.com/kaiosmacedo/painel-obsidian)** — builds an Obsidian home dashboard from your Kanban boards, calendar, habits and notes, adapted to your own vault.
@@ -71,7 +85,6 @@ A browser-only BPMN modeler and viewer with token simulation, batch simulation w
 
 ### Also building
 
-- **Tax-filing AI agent** — a .NET 10 agent that validates Brazilian ECF/SPED tax filings, with RAG over the official manuals (PgVector), MCP and A2A, built spec-first with 420+ tests.
 - **MAIA** — a voice-first hub for AI agents in C#: one place to create, customize and talk to your own agents.
 - **Agent work kit** — the skills, scripts and rules I run Claude Code with, synced across two machines, with asynchronous hand-offs between them.
 
