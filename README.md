@@ -48,23 +48,23 @@ I'm a **software engineer from Niterói, Brazil**, building **AI agents on .NET*
 
 #### 01 — [ECF tax-filing agent](https://github.com/kaiosmacedo/Agente-ECF)
 
-**AI Agents · RAG · MCP · A2A** — built spec-first, with a live demo
+**AI Agents · RAG · MCP · A2A** — built spec-first
 
 A .NET 10 agent that checks Brazilian ECF/SPED corporate tax filings: it identifies the layout version, validates every record against the official manual and returns a verdict with what to fix, each rule citing the manual page. It answers questions only with passages from the manuals (RAG over PgVector, searched over MCP), and other agents can call it over A2A.
 
 <p align="center">
-  <a href="https://agente-ecf-agente.vercel.app/swagger">
+  <a href="https://github.com/kaiosmacedo/Agente-ECF">
     <img src="assets/agente-ecf.png" alt="An ECF file goes into the agent by REST or A2A; the agent searches the official manuals over MCP (RAG on PgVector) and answers HTTP 201 with the verdict recusado, the finding EST-CAMPO-006 on line 1 and the manual page, 63" width="100%" />
   </a>
 </p>
 
-**Try it, no key needed:** open the [Swagger](https://agente-ecf-agente.vercel.app/swagger), pick `POST /analises` → *Try it out* and send the synthetic file [`01-valor-fora-da-lista.txt`](https://github.com/kaiosmacedo/Agente-ECF/blob/main/tests/Api.Agente.Tests/Dados/ecf/gabarito/01-valor-fora-da-lista.txt). In about five seconds you get the answer above: the verdict, the finding on line 1 and the manual page it comes from. The demo is public and keeps what it receives, so send synthetic files only.
+The picture is a real answer of the API for a synthetic file: the verdict, the finding on line 1 and the manual page it comes from. The repository explains how to run it on your own machine.
 
 `C#` · `.NET 10` · `ASP.NET Core` · `PostgreSQL` · `PgVector` · `MCP` · `A2A` · `OpenTelemetry` · `GitHub Actions`
 
 **Engineering evidence:** 430+ xUnit tests (in-memory HTTP, PostgreSQL in containers, contract and architecture tests); every change goes through OpenSpec (proposal → spec → plan → tasks), validated in strict mode, with ADRs; no rule is made up, each one cites the manual, the version and the page.
 
-[Live demo](https://agente-ecf-agente.vercel.app/swagger) · [Repository](https://github.com/kaiosmacedo/Agente-ECF)
+[Repository](https://github.com/kaiosmacedo/Agente-ECF)
 
 ### Voice AI · Process modeling
 

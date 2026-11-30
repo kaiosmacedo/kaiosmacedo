@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="An ECF file goes into the agent by REST or A2A. The agent runs its steps and searches the official manuals over MCP, in a RAG base on PgVector. It answers HTTP 201 with the verdict recusado, the finding EST-CAMPO-006 on line 1 and the manual page, 63.">
-  <!-- Agente-ECF at a glance, same look as banner.svg. The card shows the real answer of the live demo
+  <!-- Agente-ECF at a glance, same look as banner.svg. The card shows a real answer of the API
        (POST /analises with tests/Api.Agente.Tests/Dados/ecf/gabarito/01-valor-fora-da-lista.txt). -->
   <defs>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
