@@ -88,6 +88,7 @@ A browser-only BPMN modeler and viewer with token simulation, batch simulation w
 
 ### Developer tooling — Claude Code skills (pt-BR)
 
+- **[respostas-estruturadas](https://github.com/kaiosmacedo/respostas-estruturadas)** — turns an answer into a slide PDF, a voice-over by Gemini and a narrated video; free, with a guided first run that sets up the key and makes the first video.
 - **[painel-obsidian](https://github.com/kaiosmacedo/painel-obsidian)** — builds an Obsidian home dashboard from your Kanban boards, calendar, habits and notes, adapted to your own vault.
 - **[ligar-pc-pela-alexa](https://github.com/kaiosmacedo/ligar-pc-pela-alexa)** — walks you through turning on a Windows PC from anywhere through Alexa (Wake-on-LAN sent by the Echo) and reaching it remotely.
 
