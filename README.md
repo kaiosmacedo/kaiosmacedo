@@ -92,6 +92,7 @@ A browser-only BPMN modeler and viewer with token simulation, batch simulation w
 - **[painel-obsidian](https://github.com/kaiosmacedo/painel-obsidian)** — builds an Obsidian home dashboard from your Kanban boards, calendar, habits and notes, adapted to your own vault.
 - **[ligar-pc-pela-alexa](https://github.com/kaiosmacedo/ligar-pc-pela-alexa)** — walks you through turning on a Windows PC from anywhere through Alexa (Wake-on-LAN sent by the Echo) and reaching it remotely.
 - **[acesso-remoto](https://github.com/kaiosmacedo/acesso-remoto)** — sets up remote access between your home PC, your work PC and your phone, in whichever directions you pick, over Tailscale with Sunshine and Moonlight: it checks what each PC already has, installs and explains each piece, keeps the firewall open only to your tailnet and tests every direction, including from 4G.
+- **[cs-no-bodycam](https://github.com/kaiosmacedo/cs-no-bodycam)** — walks you through installing BC_MOD, the mod that brings CS2's Dust II and 5v5 bomb mode into Bodycam: it checks your PC, downloads only from the official site, verifies each file (SHA-256 and VirusTotal) and stays with you until the first match; also ships as a paste-in prompt for ChatGPT, Gemini or any other AI.
 
 ### Also building
 
